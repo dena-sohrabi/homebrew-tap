@@ -1,9 +1,9 @@
 cask "today-notes" do
-  version "0.2.0"
-  sha256 "b47bff221890d78ebf2d94de18ffed708b4ea9e6f04a7dfd66db29219ba126aa"
+  version "0.3.0"
+  sha256 "14bb318182ce7632bbeef7aa1aeb6a062e0217962cda95ab0f28ce7d0147b0d4"
 
-  url "https://github.com/dena-sohrabi/Today/releases/download/v#{version}/Starlight.dmg"
-  name "Starlight"
+  url "https://github.com/dena-sohrabi/Today/releases/download/v#{version}/Today.dmg"
+  name "Today"
   desc "Native Markdown notebook with daily notes and tabs"
   homepage "https://github.com/dena-sohrabi/Today"
 
@@ -15,7 +15,7 @@ cask "today-notes" do
   auto_updates true
   depends_on macos: ">= :sonoma"
 
-  app "Starlight.app"
+  app "Today Notes.app"
 
   zap trash: [
     "~/Library/Caches/app.starlight.notes",
