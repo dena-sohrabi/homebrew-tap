@@ -1,6 +1,6 @@
 cask "today-notes" do
-  version "0.5.0"
-  sha256 "11f62b24adcef9eb84bc376c31ff4032db70bf96b02bf7fc7fe97538c5eb0c16"
+  version "0.6.0"
+  sha256 "42acce01c9576bb134bfa3c51c1e1530be923d4f7c0887eb3462db3d98764946"
 
   url "https://github.com/dena-sohrabi/Today/releases/download/v#{version}/Dawn.dmg"
   name "Dawn"
